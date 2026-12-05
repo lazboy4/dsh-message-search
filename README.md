@@ -17,10 +17,10 @@ English: an in-conversation search bar for DeepSeek Harness — opens from a mag
 ## 安装
 
 ```sh
-dsh plugin add dsh-message-search
+dsh plugin add https://github.com/lazboy4/dsh-message-search/releases/download/v0.1.0/dsh-message-search-0.1.0.tgz
 ```
 
-或从 GitHub Release 下载 `dsh-message-search-0.1.0.tgz` 后安装该文件。
+也可以手动下载 [Release](https://github.com/lazboy4/dsh-message-search/releases) 里的 `dsh-message-search-0.1.0.tgz`，再安装这个文件。未发布到 npm，因此不能 `dsh plugin add dsh-message-search`。
 
 ## 索引
 
