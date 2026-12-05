@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session search",
+    "description": "Find inside the conversation with role filters, a result list, and in-place highlighting.",
+    "detail": "docs/DETAIL.md"
+  }
+}

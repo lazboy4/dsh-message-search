@@ -1,0 +1,46 @@
+{
+  "name": "dsh-message-search",
+  "version": "0.1.0",
+  "description": "In-conversation search with role filtering, result list, highlighting and full-text search across sessions.",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "search"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lazboy4/dsh-message-search.git"
+  },
+  "homepage": "https://github.com/lazboy4/dsh-message-search#readme",
+  "bugs": {
+    "url": "https://github.com/lazboy4/dsh-message-search/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+_tmp/
+node_modules/
+*.log
+*.sqlite
+.DS_Store

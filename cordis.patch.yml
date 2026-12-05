@@ -1,0 +1,15 @@
+- insert:
+    - id: message-search-group
+      name: cordis:group
+      group: true
+      isolate:
+        sessionQuery: true
+      config:
+        - id: message-search-sqlite
+          name: '@deepseek-ai/dsh-session-query-sqlite'
+          config:
+            path: 'C:/Users/lazboy/.dsh/storages/message-search/index.sqlite'
+            openAt: first-search
+            defaultLimit: 30
+        - id: message-search
+          name: 'dsh-message-search'
